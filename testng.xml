@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="RestAssured API Suite" parallel="methods" thread-count="3">
+
+    <parameter name="baseUrl" value="https://api.example.com" />
+
+    <test name="Booking Management Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+
+            </run>
+        </groups>
+
+        <classes>
+            <class name="Bookings.Booking" />
+
+        </classes>
+    </test>
+
+</suite>
